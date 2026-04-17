@@ -10,6 +10,11 @@ export default defineConfig({
     // Run setup file before every test suite
     setupFiles: ["./vitest.setup.ts"],
     globals: true,
+    // Use node moduleResolution so @testing-library/react CJS re-exports resolve
+    // (Next.js uses "bundler" resolution which breaks CJS re-export chains)
+    typecheck: {
+      tsconfig: "./tsconfig.test.json",
+    },
     // Coverage thresholds — CI will fail below these
     coverage: {
       provider: "v8",

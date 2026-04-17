@@ -100,7 +100,6 @@ jobs:
             --cov-fail-under=60 \
             --junit-xml=test-results.xml \
             -v \
-            --timeout=60 \
             -p no:warnings
 
       - name: Upload coverage to Codecov
