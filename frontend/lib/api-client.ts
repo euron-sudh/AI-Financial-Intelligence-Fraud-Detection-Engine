@@ -122,7 +122,7 @@ async function request<T>(
 
   if (!res.ok) {
     const err = await res.json().catch(() => ({ detail: res.statusText }));
-    throw new Error(err.detail || `HTTP ${res.status}`);
+    throw new Error(err.detail || res.statusText || `HTTP ${res.status}`);
   }
 
   return res.json() as T;
