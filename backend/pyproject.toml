@@ -22,7 +22,7 @@ redis = {extras = ["asyncio"], version = "^5.2.0"}
 celery = {extras = ["redis"], version = "^5.4.0"}
 httpx = "^0.28.0"
 python-dotenv = "^1.0.1"
-structlog = "^24.4.0"
+structlog = ">=24.4,<26.0"
 cryptography = "^43.0.3"
 # ML dependencies
 scikit-learn = "^1.5.2"
